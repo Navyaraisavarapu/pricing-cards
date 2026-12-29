@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pricing plans</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section>
+      <h2>Choose your plan</h2>
+      <p>Save about 20% with yearly billing.</p>
+      <div class="toggle" role="group" aria-label="Billing period">
+        <button type="button" id="monthly" aria-pressed="true">Monthly</button>
+        <button type="button" id="yearly" aria-pressed="false">Yearly</button>
+      </div>
+      <div class="cards">
+      <article class="card ">
+        
+        <h3>Starter</h3>
+        <p><span class="currency">₹</span><span class="price" data-monthly="199" data-yearly="1910">199</span> <span class="unit">per month</span></p>
+        <ul>
+          <li>1 project</li>
+          <li>2 GB storage</li>
+          <li>Basic templates</li>
+          <li>Email support</li>
+          <li>1 user</li>
+        </ul>
+        <button type="button" class="cta">Choose Starter</button>
+      </article>
+      <article class="card popular">
+        <p class="ribbon">Popular</p>
+        <h3>Pro</h3>
+        <p><span class="currency">₹</span><span class="price" data-monthly="499" data-yearly="4790">499</span> <span class="unit">per month</span></p>
+        <ul>
+          <li>10 projects</li>
+          <li>20 GB storage</li>
+          <li>All templates</li>
+          <li>Priority support</li>
+          <li>3 users</li>
+        </ul>
+        <button type="button" class="cta">Choose Pro</button>
+      </article>
+      <article class="card value">
+        <p class="ribbon">Best Value</p>
+        <h3>Team</h3>
+        <p><span class="currency">₹</span><span class="price" data-monthly="999" data-yearly="9590">999</span> <span class="unit">per month</span></p>
+        <ul>
+          <li>Unlimited projects</li>
+          <li>100 GB storage</li>
+          <li>All templates</li>
+          <li>Chat support</li>
+          <li>15 users</li>
+        </ul>
+        <button type="button" class="cta">Choose Team</button>
+      </article>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Trebuchet MS", system-ui, sans-serif; background: #f2f7f6; color: #12302d; line-height: 1.6; }
+section { max-width: 64rem; margin: 0 auto; padding: 2.5rem 1rem; text-align: center; }
+h2 { font-size: 2rem; margin: 0; }
+button { font: inherit; cursor: pointer; border: 2px solid #0b6b60; padding: 0.6rem 1.4rem; background: #fff; color: #0b6b60; }
+button:focus-visible { outline: 3px solid #b45309; outline-offset: 3px; }
+.toggle button[aria-pressed="true"], .cta { background: #0b6b60; color: #fff; }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; align-items: center; margin-top: 2.5rem; }
+.card { position: relative; background: #fff; border: 2px solid #d3e3e0; border-radius: 1rem; padding: 2rem 1.25rem; transition: transform .25s ease, box-shadow .25s ease; }
+.card:hover { transform: translateY(-6px); box-shadow: 0 16px 32px rgba(18, 48, 45, .18); }
+.popular { border-color: #0b6b60; padding-block: 3rem; }
+.ribbon { position: absolute; top: 0; left: 50%; transform: translate(-50%, -50%); margin: 0; padding: 0.2rem 1rem; white-space: nowrap; background: #9a3412; color: #fff; border-radius: 1rem; }
+.currency, .price { font-size: 2.25rem; font-weight: bold; }
+ul { list-style: none; padding: 0; }
+li { padding: 0.35rem 0; border-bottom: 1px solid #e3eeec; }
+.cta { width: 100%; }
+
+@media (max-width: 799px) {
+  .cards { grid-template-columns: 1fr; gap: 2rem; }
+  .popular { order: -1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card { transition: none; }
+  .card:hover { transform: none; }
+}
